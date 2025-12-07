@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Death of Ivan Ilyich | Leo Tolstoy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-wrapper">
+        <img src="dim_hallway_background.png" alt="Background" class="background-image">
+    </div>
+
+    <nav>
+        <div class="logo">
+            <a href="index.html"
+                style="font-family: var(--font-heading); font-size: 1.5rem; text-decoration: none; color: var(--text-color);">L.T.</a>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="active">The Book</a>
+            <a href="about.html">About Naman</a>
+        </div>
+        <button id="theme-toggle" class="theme-toggle">Dark Mode</button>
+    </nav>
+
+    <div class="container">
+
+        <!-- Hero Quote -->
+        <div class="hero-quote">
+            <blockquote>A desire for desires — boredom.</blockquote>
+        </div>
+
+        <section class="section">
+            <h1 class="title-large">The Death of Ivan Ilyich</h1>
+            <h2 class="subtitle">A Masterpiece of Existential Literature</h2>
+
+            <div class="content-grid">
+                <div class="text-block">
+                    <p>
+                        "The Death of Ivan Ilyich" is one of the masterpieces of Leo Tolstoy's late fiction.
+                        It tells the story of a high-court judge in 19th-century Russia and his sufferings and death
+                        from a terminal illness.
+                    </p>
+                    <p>
+                        The novella is widely acclaimed as one of the finest examples of the novella form.
+                </div>
+            </div>
+        </section>
+
+        <!-- Continue Reading Section -->
+        <div class="continue-reading section">
+            <h3 style="font-family: var(--font-heading); font-size: 2rem;">Explore Further</h3>
+            <div class="continue-options">
+                <a href="#" class="continue-card">
+                    <h4>Characters</h4>
+                    <span>Analysis of Ivan, Praskovya, and Gerasim</span>
+                </a>
+                <a href="#" class="continue-card">
+                    <h4>Chapter Insights</h4>
+                    <span>Deep dive into key chapters</span>
+                </a>
+                <a href="#" class="continue-card">
+                    <h4>Philosophy</h4>
+                    <span>Tolstoy's spiritual crisis</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption" class="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
